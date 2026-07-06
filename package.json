@@ -1,0 +1,13 @@
+{
+  "name": "halstead-nail-bar",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static marketing site for Halstead Nail Bar.",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.13"
+  }
+}

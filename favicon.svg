@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Halstead Nail Bar icon">
+  <rect width="32" height="32" rx="9" fill="#8C3A48"/>
+  <path d="M16 6.5c-4.1 0-6.9 4.3-6.9 9.6 0 5.9 3 10.4 6.9 10.4s6.9-4.5 6.9-10.4c0-5.3-2.8-9.6-6.9-9.6z" fill="#FFF0F2"/>
+  <path d="M16 10c1.6 2 2.3 4.6 2.3 7.4" stroke="#8C3A48" stroke-width="0.9" fill="none" stroke-linecap="round" opacity="0.55"/>
+</svg>
